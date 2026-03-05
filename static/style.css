@@ -1,0 +1,13 @@
+body {
+    font-family: Arial;
+}
+
+table {
+    border-collapse: collapse;
+    width: 80%;
+}
+
+th, td {
+    border: 1px solid rgb(209, 11, 223);
+    padding: 8px;
+}
